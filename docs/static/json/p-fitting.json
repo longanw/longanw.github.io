@@ -77,7 +77,7 @@
       "src": "picture/pipe/941105003270.png"
     },
     {
-      "title": "直角内丝弯头",
+      "title": "直角内丝短弯头",
       "src": "picture/pipe/941105005071.png"
     },
     {
@@ -87,6 +87,10 @@
     {
       "title": "过桥弯",
       "src": "picture/pipe/941105005020.png"
+    },
+	{
+      "title": "法兰转换接头（卡压法兰）",
+      "src": "picture/pipe/941110010080.png"
     },
     {
       "title": "管卡PT型",
@@ -111,6 +115,10 @@
     {
       "title": "自卡式管卡",
       "src": "picture/pipe/640002002040.png"
+    },
+	{
+      "title": "U型码",
+      "src": "picture/pipe/640005005080.png"
     },
     {
       "title": "不锈钢排卡",

@@ -798,8 +798,16 @@
         <div class="col-lg-3 col-md-6 col-sm">
           <div><button data-target="#calendar" data-toggle="modal" class="btn btn-sm pmd-btn-fab pmd-btn-flat pmd-ripple-effect btn-primary" type="button"><img src="static/images/Calendar.svg" alt="日历" /></button></div>
         </div>
+
         <div class="col-lg-9">
           <div class="visible-lg"><span id="time"></span></div>
+	  		<div>
+	  		<ul class="navbar-nav ignore">
+	  			<li><a href="javascript:translate.changeLanguage('chinese_simplified');">简|</a></li>
+	  			<li><a href="javascript:translate.changeLanguage('chinese_traditional');">繁|</a></li>
+	  			<li><a href="javascript:translate.changeLanguage('english');">En</a></li>
+	  		</ul>
+	  	</div>
         </div>
       </div>
     </div>
@@ -936,8 +944,9 @@
 
   </script>
 
-  <script src="https://cdn.staticfile.net/translate.js/3.1.7/translate.js"></script>
+  <script src="https://cdn.staticfile.net/translate.js/3.8.0/translate.js"></script>
   <script>
+	translate.selectLanguageTag.show = false;
     translate.setAutoDiscriminateLocalLanguage();
     translate.service.use('client.edge'); //设置机器翻译服务通道，直接客户端本身，不依赖服务端 。相关说明参考 http://translate.zvo.cn/43086.html
     translate.execute();
