@@ -38,6 +38,7 @@
 <body>
 
   <!-- Loader -->
+  <!-- 关闭载入动画
   <div class="showbox" id="preloader">
     <div class="loader">
       <div class="spinner">
@@ -46,7 +47,7 @@
       <p class="loading-text">页面载入中，请耐心等待...</p>
     </div>
   </div>
-
+  -->
   <!-- Navbar 导航栏 -->
   <nav class="navbar navbar-inverse navbar-fixed-top pmd-navbar primary-navbar">
     <div class="container">
@@ -796,22 +797,22 @@
     <div class="hidden-xs calendar">
       <div class="row">
         <div class="col-lg-3 col-md-6 col-sm">
+
           <div><button data-target="#calendar" data-toggle="modal" class="btn btn-sm pmd-btn-fab pmd-btn-flat pmd-ripple-effect btn-primary" type="button"><img src="static/images/Calendar.svg" alt="日历" /></button></div>
         </div>
 
         <div class="col-lg-9">
           <div class="visible-lg"><span id="time"></span></div>
-	  		<div>
-	  		<ul class="navbar-nav ignore">
-	  			<li><a href="javascript:translate.changeLanguage('chinese_simplified');">简|</a></li>
-	  			<li><a href="javascript:translate.changeLanguage('chinese_traditional');">繁|</a></li>
-	  			<li><a href="javascript:translate.changeLanguage('english');">En</a></li>
-	  		</ul>
-	  	</div>
+
+          <div class="ignore" style="text-align:center; width: 100%;font-size: 12px;"><a href="javascript:translate.changeLanguage('chinese_simplified');">简-</a>
+            <a href="javascript:translate.changeLanguage('chinese_traditional');">繁-</a>
+            <a href="javascript:translate.changeLanguage('english');">EN</a>
+          </div>
+
         </div>
       </div>
     </div>
-    <div tabindex="-1" class="modal fade" id="calendar" style="display: none;" aria-hidden="true">
+    <div tabindex="-1" class="modal fade ignore" id="calendar" style="display: none;" aria-hidden="true">
       <div class="modal-dialog">
         <div class="modal-content">
           <div class="modal-header">
@@ -946,7 +947,7 @@
 
   <script src="https://cdn.staticfile.net/translate.js/3.8.0/translate.js"></script>
   <script>
-	translate.selectLanguageTag.show = false;
+    translate.selectLanguageTag.show = false;
     translate.setAutoDiscriminateLocalLanguage();
     translate.service.use('client.edge'); //设置机器翻译服务通道，直接客户端本身，不依赖服务端 。相关说明参考 http://translate.zvo.cn/43086.html
     translate.execute();
