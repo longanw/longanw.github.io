@@ -21,9 +21,9 @@
       "title": "GB/T 19228.2-2011《不锈钢卡压式管件组件 第2部分 连接用薄壁不锈钢管》"
 		},
     {
-      "pic": "picture/std/GBT19228.1-2011_cover.jpg",
-      "filename": "ac901042db6edd667168ff8c157a2e9f",
-      "title": "GB/T 19228.1-2011《不锈钢卡压式管件组件 第1部分 卡压式管件》"
+      "pic": "picture/std/GBT19228.1-2024_cover.jpg",
+      "filename": "19c466aa694785064de043df737f7e7c",
+      "title": "GB/T 19228.1-2024《不锈钢卡压式管件组件 第1部分 卡压式管件》"
 		},
     {
       "pic": "picture/std/GBT12771-2019_cover.jpg",
@@ -239,6 +239,11 @@
       "pic": "picture/std/GB50265-2022_cover.jpg",
       "filename": "a0e366e1237b345d7a7ddd94f703ec51",
       "title": "GB 50265-2022《泵站设计标准》"
-        }
+        },
+    {
+      "pic": "picture/std/GBT19228.1-2011_cover.jpg",
+      "filename": "ac901042db6edd667168ff8c157a2e9f",
+      "title": "GB/T 19228.1-2011《不锈钢卡压式管件组件 第1部分 卡压式管件》"
+		}
     ]
 }
